@@ -1,6 +1,6 @@
 # TOPICS
 
-## 0. Overviews, Surveys, Classifications and Literature Reviews
+## Overviews, Surveys, Classifications and Literature Reviews
 
 Masson, Constantin and Corley, Jonathan and Syriani, Eugene. Feature Model For Collaborative Modeling Environments (CommitMDE 2017) [Link](https://ceur-ws.org/Vol-2019/commitmde_5.pdf)
 
@@ -17,10 +17,10 @@ Zweihoff, Philip and Naujokat, Stefan and Steffen, Bernhard. Pyro: Generating Do
 
 ## General-Purpose Modelling Frameworks
 
-- (WebGME)[https://webgme.org/]
-- (AtoMPM)[https://atompm.github.io/]
-- (HubCap)[https://www.hubcap.eu/]
-- (Bumble-CE)[https://ieeexplore.ieee.org/abstract/document/10125580]
+- [WebGME](https://webgme.org/)
+- [AtoMPM](https://atompm.github.io/)
+- [HubCap](https://www.hubcap.eu/)
+- [Bumble-CE](https://ieeexplore.ieee.org/abstract/document/10125580)
 
 ## Collaboration applied to specific domains
 
